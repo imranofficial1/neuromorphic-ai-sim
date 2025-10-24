@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neuromorphic Edge AI - Smart Agriculture Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>🌾 Neuromorphic Edge AI for Smart Agriculture</h1>
+      <p>Real-time, Solar-Powered Crop Monitoring & Pest Detection</p>
+      <button id="startSim">Start Live Simulation</button>
+    </div>
+  </section>
+
+  <!-- Loading Screen -->
+  <section class="loading" id="loadingScreen">
+    <div class="loader"></div>
+    <p>Initializing Neuromorphic AI Engine... Please wait 🌱</p>
+  </section>
+
+  <!-- Simulation Dashboard -->
+  <section class="simulation hidden">
+    <h2>Live Simulation Dashboard</h2>
+
+    <div class="console">
+      <h3>System Console</h3>
+      <div id="consoleOutput"></div>
+    </div>
+
+    <div class="dashboard">
+      <div class="card green"><h3>Crop Health</h3><p id="cropHealth">--%</p></div>
+      <div class="card orange"><h3>Power Usage</h3><p id="powerUsage">-- W</p></div>
+      <div class="card blue"><h3>AI Accuracy</h3><p id="accuracy">--%</p></div>
+      <div class="card yellow"><h3>Solar Status</h3><p id="solarStatus">--</p></div>
+    </div>
+
+    <!-- Crop Health Monitor Section -->
+    <h2 class="cropTitle">Individual Crop Health Monitor</h2>
+    <div class="cropGrid" id="cropGrid">
+      <div class="cropCard" data-crop="Tomato">🍅 Tomato<br><span class="health">--%</span><br><small>Status: --</small></div>
+      <div class="cropCard" data-crop="Brinjal">🍆 Brinjal<br><span class="health">--%</span><br><small>Status: --</small></div>
+      <div class="cropCard" data-crop="Banana">🍌 Banana<br><span class="health">--%</span><br><small>Status: --</small></div>
+      <div class="cropCard" data-crop="Mango">🥭 Mango<br><span class="health">--%</span><br><small>Status: --</small></div>
+      <div class="cropCard" data-crop="Chili">🌶️ Chili<br><span class="health">--%</span><br><small>Status: --</small></div>
+      <div class="cropCard" data-crop="Carrot">🥕 Carrot<br><span class="health">--%</span><br><small>Status: --</small></div>
+      <div class="cropCard" data-crop="Coconut">🥥 Coconut<br><span class="health">--%</span><br><small>Status: --</small></div>
+      <div class="cropCard" data-crop="Paddy">🌾 Paddy<br><span class="health">--%</span><br><small>Status: --</small></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Mohammed Imran K — Neuromorphic Edge AI for Sustainable Agriculture 🌻</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
